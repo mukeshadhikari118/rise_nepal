@@ -1,0 +1,35 @@
+:root{--bg:#ffffff;--fg:#111;--muted:#5a5a5a;--primary:#d32f2f;--card:#fafafa;border-color:#e6e6e6}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--fg)}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--border-color);position:sticky;top:0;background:var(--bg);z-index:10}
+.brand{display:flex;align-items:center;gap:8px}
+.flag{font-size:24px}
+h1{font-size:18px;margin:0}
+.actions{display:flex;align-items:center;gap:12px}
+.toggle{font-size:12px;display:flex;align-items:center;gap:6px}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.summary{font-size:14px;margin:12px 0 16px}
+.card{background:var(--card);border:1px solid var(--border-color);border-radius:10px;padding:12px}
+.section{margin:8px 0}
+.categories{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.cat{display:flex;gap:6px;align-items:center;justify-content:center;padding:10px;border:1px solid var(--border-color);background:#fff;border-radius:8px;cursor:pointer}
+.cat[aria-pressed="true"]{outline:2px solid var(--primary);border-color:var(--primary)}
+.label{display:flex;flex-direction:column;gap:6px;font-size:14px}
+textarea,input,select,button{font:inherit}
+textarea{width:100%;min-height:120px;padding:8px;border-radius:8px;border:1px solid var(--border-color)}
+input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--border-color)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.primary{background:var(--primary);color:#fff;border:none;border-radius:8px;padding:10px 14px;cursor:pointer}
+.muted{color:var(--muted);font-size:12px}
+.footer{padding:20px 16px;border-top:1px solid var(--border-color);text-align:center}
+.hidden{display:none}
+.stats{margin:16px 0;font-size:14px}
+
+/* Accessibility toggles */
+.high-contrast{--bg:#000;--fg:#fff;--muted:#ddd;--primary:#ff5252;--card:#111;--border-color:#444}
+.large-text{font-size:18px}
+
+@media (max-width:480px){
+	.grid{grid-template-columns:1fr}
+}
+

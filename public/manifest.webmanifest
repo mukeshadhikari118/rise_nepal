@@ -1,0 +1,10 @@
+{
+	"name": "Rebuild Nepal Together",
+	"short_name": "RebuildNP",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#ffffff",
+	"theme_color": "#d32f2f",
+	"icons": []
+}
+
